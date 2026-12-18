@@ -1,0 +1,23 @@
+sku,product_name,location,on_hand,reserved,unit
+00101,Canvas Tote Bag Natural,A-01,40,0,each
+00102,Canvas Tote Bag Black,A-02,25,3,each
+00103,Ceramic Mug 11oz White,B-01,60,0,each
+00104,Ceramic Mug 11oz Navy,B-02,48,8,each
+00205,Soy Candle Lavender,C-01,30,0,each
+00206,Soy Candle Cedar,C-02,18,0,each
+00207,Linen Napkin Set 4pk,D-01,2,0,case(12)
+00310,Bamboo Coaster Set,E-01,100,0,each
+00311,Bamboo Serving Tray,E-02,15,0,each
+00311,Bamboo Serving Tray,E-09,10,2,each
+00412,Glass Storage Jar 8oz,F-01,0,0,each
+00413,Glass Storage Jar 16oz,F-02,35,0,each
+00514,Wool Throw Grey,G-01,9,1,each
+00515,Wool Throw Oat,G-02,14,0,each
+00620,Enamel Pin Set,H-01,80,0,each
+00621,Sticker Pack,H-02,200,0,each
+00730,Tea Sampler,I-01,22,2,each
+00731,Tea Tin Large,I-02,5,0,each
+00732,Honey Dipper Wood,I-03,64,4,each
+00840,Beeswax Wrap Set,J-01,10,0,each
+00841,Cotton Dish Cloth,J-02,75,0,each
+00842,Reusable Straw Kit,J-03,33,3,each

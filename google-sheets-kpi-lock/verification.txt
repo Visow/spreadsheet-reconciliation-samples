@@ -1,0 +1,6 @@
+Offline Node.js simulation only. Google Sheets was not run.
+PASS  January stayed at 60 leads (5%) after February saved at 90 (6%).
+PASS  Re-saving February with 120 leads was rejected. Both rows unchanged.
+PASS  Blank, malformed, out-of-range and non-text months rejected.
+PASS  A simulated competing click could not write or release the existing lock.
+PASS  A simulated write error released the lock.
